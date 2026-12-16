@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grupo Castro | Fale no WhatsApp</title>
+<meta name="description" content="Peças e oficina em Rio Branco. Escolha a loja e chame no WhatsApp.">
+<meta property="og:title" content="Grupo Castro | Fale no WhatsApp"><meta property="og:image" content="https://castrocentroautomotivo2026-prog.github.io/whatsapp/icone.jpg"><link rel="icon" href="icone.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;1,900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;font-family:Montserrat,Arial,sans-serif;color:#fff;background:#03331b;display:flex;flex-direction:column;align-items:center}
+.topo{position:relative;width:100%;height:250px;background:url(fundo.jpg) 50% 42%/cover}
+.topo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,51,27,.35),#03331b 98%)}
+main{position:relative;z-index:1;width:100%;max-width:460px;padding:0 20px 32px;margin-top:-118px;text-align:center}
+.logo{width:88%;display:block;margin:0 auto}h1{font-size:21px;line-height:1.3;font-weight:700;margin:26px 0 6px;text-wrap:balance}p{margin:0 0 24px;font-size:16px;color:#cfe6d8}
+a.loja{display:flex;align-items:center;gap:16px;background:#fff;color:#06381f;text-decoration:none;text-align:left;border-radius:14px;padding:16px 18px;margin-bottom:14px;min-height:80px;transition:transform .15s}
+a.loja:active{transform:scale(.98)}a.loja:focus-visible{outline:3px solid #f26a10;outline-offset:3px}
+a.loja svg{width:42px;height:42px;flex:none}b{display:block;font-size:18px;font-weight:900;font-style:italic;text-transform:uppercase}span.d{font-size:14px;font-weight:500;color:#3d5a4a}
+footer{font-size:14px;color:#a9cdb8;margin-top:22px}
+@media(prefers-reduced-motion:reduce){a.loja{transition:none}}
+</style></head><body><div class="topo"></div><main>
+<img class="logo" src="logo.png" alt="Grupo Castro">
+<h1>Da peça ao conserto, a gente resolve</h1><p>Escolha a loja e chame no WhatsApp</p>
+<div id="lojas"></div><footer>Rio Branco, Acre</footer></main>
+<script>
+// Para trocar um número, mude só o "zap" (55 + DDD + número).
+const lojas=[
+ {nome:"Auto Peças",desc:"Peças e lubrificantes",zap:"5568999172754"},
+ {nome:"Centro Automotivo",desc:"Alinhamento, freios e suspensão",zap:"556830251188"},
+ {nome:"Auto Center",desc:"Revisão e troca de óleo",zap:"556830151911"}
+];
+const ic='<svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#25d366" d="M50 5a45 45 0 0 0-38.6 68.2L5 95l22.4-6.2A45 45 0 1 0 50 5z"/><path fill="#fff" d="M36.8 28.6c-1.1-2.5-2.3-2.6-3.4-2.6h-2.9c-1 0-2.7.4-4.1 1.9s-5.4 5.2-5.4 12.8 5.5 14.8 6.3 15.8c.8 1 10.7 17.1 26.4 23.3 13 5.1 15.7 4.1 18.5 3.8s9.1-3.7 10.4-7.3 1.3-6.7.9-7.3-1.5-1-3.1-1.9-9.1-4.5-10.5-5-2.4-.8-3.4.8-4 5-4.9 6-1.8 1.1-3.4.4-6.5-2.4-12.4-7.6c-4.6-4.1-7.7-9.1-8.6-10.7s-.1-2.4.7-3.2c.7-.7 1.6-1.9 2.3-2.8s1-1.6 1.6-2.6.3-1.9-.1-2.8-3.4-8.4-4.7-11.4z"/></svg>';
+document.getElementById("lojas").innerHTML=lojas.map(l=>{
+ const m=encodeURIComponent("Olá! Vim pelo TikTok e quero falar com a Castro "+l.nome+".");
+ return `<a class="loja" ${l.zap?`href="https://wa.me/${l.zap}?text=${m}"`:""}>${ic}<div><b>${l.nome}</b><span class="d">${l.desc}</span></div></a>`}).join("");
+</script></body></html>
